@@ -14,15 +14,25 @@ I build web and mobile products end to end, from the SQL schema to the React int
 
 </div>
 
-## Now
+## About me
 
 <img align="right" src="assets/coding.gif" width="260" alt="Michael Scott and Dwight Schrute raising their hands in The Office">
 
-- Full Stack Developer at **Supertex SV** since February 2025
-- Founder of a SaaS that helps micro and small businesses (MYPES) digitize their operations
-- Learning more **Laravel**
-- Software Development Engineering, ITCA FEPADE, class of 2025
-- Based in El Salvador and Colombia
+I started programming out of curiosity: I wanted to see what makes everything around us work today. That is still how I learn, mostly on my own, alongside Software Development Engineering at ITCA FEPADE (class of 2025).
+
+AI writes some of my code, but it doesn't solve the problem for me. The analysis and the solution have to come from my own head, so that is what I work on improving most.
+
+What I've worked on since February 2025:
+
+- **Connected devices:** MQTT messaging, Redis, WebSockets and remote connections for ESP32 devices, plus connection logs for each one
+- **Applied AI:** part of the team that built a custom RAG system to answer questions about a business's own processes
+- **Live screens:** replaced constant polling with WebSockets on Laravel Reverb, so the database stopped running out of connections
+- **Faster SQL:** composite indexes, stored procedures and rewritten queries in PostgreSQL and MySQL
+- **My own product:** ControlStock, a SaaS for micro and small businesses
+
+When I'm not programming, I'm watching series or playing video games. I seem serious at first, but give me some time and we'll be quoting The Office.
+
+**Now:** going deeper into Laravel · **Based in:** El Salvador and Colombia
 
 <br clear="right">
 
