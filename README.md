@@ -42,7 +42,7 @@ I build web and mobile products end to end, from the SQL schema to the React int
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img src="assets/stack-data-light.svg" alt="MySQL, PostgreSQL, SQLite"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-tools-dark.svg"><img src="assets/stack-tools-light.svg" alt="Docker, GitHub, Vercel, AWS, Postman, VS Code, Kali, Windows"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-tools-dark.svg"><img src="assets/stack-tools-light.svg" alt="Cloudflare, GitHub, Postman, VS Code, Kali, Windows"></picture>
 
 </div>
 
