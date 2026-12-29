@@ -1,66 +1,56 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=700&color=10B981&center=true&width=500&lines=Full+Stack+Developer;Software+Engineer;Problem+Solver;Real-Time+Systems+Builder" alt="Typing SVG" />
-  <br />
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2YzZ2kwOHM3dnAzc2loYTlsZGx5bDRsM2VwaGoxNXo4ODBhcnlmcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/i79P9wUfnmPyo/giphy.gif" alt="Funny Coding GIF" style="width: 100vw; height: auto; display: block;" />
-</p>
-
-# Hi there, I'm Manrique Recinos 👋
-
-> *"Why would I tell you my weaknesses?*
-> *I work too much, I care too much, and sometimes I get too involved with my work."* – Me (but also kind of Michael Scott).
->
-> Now I'm learning more about Laravel 😎
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 **Engineer specialized in Software Development** – ITCA FEPADE, Class of 2025
-- 💼 Currently working at **Supertex SV** as a **Full Stack Developer** *(Feb 2025 – Present)*
-- 🚀 **SaaS Founder & Entrepreneur** – Actualmente desarrollando soluciones tecnológicas para la digitalización y eficiencia operativa de **MYPES** (Micro y Pequeñas Empresas).
-- 🌍 Based in **El Salvador & Colombia**
-- 🧠 Self-taught and analytical — I enjoy the full dev cycle: design → implementation
-- 💬 Respectful and serious by nature, but once I gain confidence… we're all laughing together 😄
-
----
-
-## 🛠️ Tech Stack
-
 <div align="center">
 
-### Frontend Development
-<img src="https://skillicons.dev/icons?i=react,typescript,javascript,tailwind,jquery" alt="Frontend Skills" />
+# Manrique Recinos
 
-### Backend Development
-<img src="https://skillicons.dev/icons?i=php,laravel,python,nextjs,fastapi" alt="Backend Skills" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1200&width=440&height=30&vCenter=true&center=true&lines=Full+Stack+Developer;Software+Engineer;SaaS+Founder&color=FFFFFF"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1200&width=440&height=30&vCenter=true&center=true&lines=Full+Stack+Developer;Software+Engineer;SaaS+Founder&color=111111" alt="Full Stack Developer, Software Engineer, SaaS Founder"></picture>
 
-### Database & Tools
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,docker,github" alt="Database Skills" />
-<br />
-<img src="https://skillicons.dev/icons?i=vscode,postman,vercel,kali,windows,aws" alt="Tools" />
+I build web and mobile products end to end, from the SQL schema to the React interface.
+
+<a href="https://manrique.recinos.digital"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-portfolio-dark.svg"><img src="assets/badge-portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="mailto:manrique.recinos23@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-FFFFFF?style=flat-square&logo=gmail&logoColor=111111"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Email"></picture></a>
+<a href="https://www.linkedin.com/in/manrique-recinos-64b772314/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin-dark.svg"><img src="assets/badge-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="https://github.com/ManriqueRecinos"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-FFFFFF?style=flat-square&logo=github&logoColor=111111"><img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"></picture></a>
+<a href="https://www.instagram.com/manrex_2002"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Instagram-FFFFFF?style=flat-square&logo=instagram&logoColor=111111"><img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram"></picture></a>
 
 </div>
 
----
+## Now
 
-## 📊 GitHub Stats
+<img align="right" src="assets/coding.gif" width="260" alt="Michael Scott and Dwight Schrute raising their hands in The Office">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ManriqueRecinos&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ManriqueRecinos&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManriqueRecinos&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+- Full Stack Developer at **Supertex SV** since February 2025
+- Founder of a SaaS that helps micro and small businesses (MYPES) digitize their operations
+- Learning more **Laravel**
+- Software Development Engineering, ITCA FEPADE, class of 2025
+- Based in El Salvador and Colombia
 
----
+<br clear="right">
 
-## 📫 Contact Me
+## Projects
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="25" /> &nbsp; <b>Email:</b> <a href="mailto:manrique.recinos23@gmail.com">manrique.recinos23@gmail.com</a> <br/>
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="25" /> &nbsp; <b>LinkedIn:</b> <a href="https://linkedin.com/in/manrique-recinos-64b772314/">linkedin.com/in/manrique-recinos</a> <br/>
-  <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="25" /> &nbsp; <b>Instagram:</b> <a href="https://www.instagram.com/manrex_2002">@manrex_2002</a> <br/>
-  <img src="https://railway.app/brand/logo-light.svg" alt="Portfolio" height="25" /> &nbsp; <b>Portfolio:</b> <a href="https://portfolio-production-ef6a.up.railway.app/">portfolio-production-ef6a.up.railway.app</a> <br/>
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="25" /> &nbsp; <b>GitHub:</b> <a href="https://github.com/ManriqueRecinos">github.com/ManriqueRecinos</a>
-</p>
+- **Klipex** — Captures, annotates and records your screen in one open-source app, with no account or telemetry. `Tauri` `Rust` `JavaScript` — [Klipex repo](https://github.com/ManriqueRecinos/Klipex) · [Klipex site](https://manriquerecinos.github.io/Klipex/)
+- **ControlStock** — Puts inventory, cash register and accounts in one place for small businesses. `TypeScript` `React` `PostgreSQL` — [ControlStock demo](https://demo.controlstock.recinos.digital/)
+- **Provechito Club** *(in development)* — Brings QR ordering, reservations and split bills together for restaurants. `TypeScript` `React` `PostgreSQL` — [Provechito Club site](https://market.provechito.club)
+
+## Stack
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-frontend-dark.svg"><img src="assets/stack-frontend-light.svg" alt="React, TypeScript, JavaScript, Tailwind, jQuery"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backend-dark.svg"><img src="assets/stack-backend-light.svg" alt="PHP, Laravel, Python, Next.js, FastAPI"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img src="assets/stack-data-light.svg" alt="MySQL, PostgreSQL, SQLite"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-tools-dark.svg"><img src="assets/stack-tools-light.svg" alt="Docker, GitHub, Vercel, AWS, Postman, VS Code, Kali, Windows"></picture>
+
+</div>
+
+## GitHub
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ManriqueRecinos&show_icons=true&hide_rank=true&hide=contribs&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&bg_color=00000000&hide_border=true&disable_animations=true"><img src="https://github-stats-extended.vercel.app/api?username=ManriqueRecinos&show_icons=true&hide_rank=true&hide=contribs&title_color=111111&icon_color=111111&text_color=111111&bg_color=00000000&hide_border=true&disable_animations=true" alt="GitHub stats" height="150"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ManriqueRecinos&hide_border=true&disable_animations=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&stroke=FFFFFF"><img src="https://streak-stats.demolab.com/?user=ManriqueRecinos&hide_border=true&disable_animations=true&background=00000000&ring=111111&fire=111111&currStreakNum=111111&currStreakLabel=111111&sideNums=111111&sideLabels=111111&dates=111111&stroke=111111" alt="GitHub contribution streak" height="150"></picture>
+
+</div>
