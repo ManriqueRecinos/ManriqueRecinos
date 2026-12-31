@@ -39,7 +39,7 @@ When I'm not programming, I'm watching series or playing video games. I seem ser
 ## Projects
 
 - **Klipex** — Captures, annotates and records your screen in one open-source app, with no account or telemetry. `Tauri` `Rust` `JavaScript` — [Klipex repo](https://github.com/ManriqueRecinos/Klipex) · [Klipex site](https://manriquerecinos.github.io/Klipex/)
-- **ControlStock** — Puts inventory, cash register and accounts in one place for small businesses. `TypeScript` `React` `PostgreSQL` — [ControlStock demo](https://demo.controlstock.recinos.digital/)
+- **ControlStock** — Puts inventory, cash register and accounts in one place for small businesses. `TypeScript` `React` `PostgreSQL` — [ControlStock demo](https://demo.controlstock.store/)
 - **Provechito Club** *(in development)* — Brings QR ordering, reservations and split bills together for restaurants. `TypeScript` `React` `PostgreSQL` — [Provechito Club site](https://market.provechito.club)
 
 ## Stack
